@@ -18,9 +18,10 @@
       <version>5.0.0</version>
       <version>5.0.0-SNAPSHOT</version>
       <version>5.0.0.1</version>
+      <version>5.0.0.2</version>
       <version>5.1.0</version>
       <version>5.1.0.1</version>
     </versions>
-    <lastUpdated>20261215182134</lastUpdated>
+    <lastUpdated>20261218113057</lastUpdated>
   </versioning>
 </metadata>
